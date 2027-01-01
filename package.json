@@ -1,0 +1,13 @@
+{
+  "name": "citekit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CiteKit · 引文小助手 — 网页一键生成参考文献（GB/T 7714 / APA / MLA / BibTeX）",
+  "scripts": {
+    "test": "node --test tests/run-tests.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.3.0"
+  },
+  "license": "MIT"
+}
