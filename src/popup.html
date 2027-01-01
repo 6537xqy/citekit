@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CiteKit · 引文小助手</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="../icons/icon48.png" alt="" width="22" height="22" />
+      <span class="brand-name">CiteKit <em>引文小助手</em></span>
+    </div>
+    <span class="ver">v1.0.0</span>
+  </header>
+
+  <main id="main">
+    <section id="loading" class="state">正在读取这个页面的书目信息…</section>
+    <section id="error" class="state state--error" hidden>
+      <p id="error-text">这个页面暂时读不了呢</p>
+      <p class="state-hint">浏览器内置页面（chrome:// 开头）是不允许扩展读取的哦，换一个普通网页试试～</p>
+    </section>
+
+    <section id="content" hidden>
+      <div class="meta">
+        <p class="meta-title" id="meta-title"></p>
+        <p class="meta-sub" id="meta-sub"></p>
+      </div>
+
+      <div class="tabs" id="tabs" role="tablist"></div>
+
+      <pre class="preview" id="preview"></pre>
+
+      <div class="actions">
+        <button id="copy" class="btn btn--primary">复制这条引用</button>
+        <button id="copy-md" class="btn btn--ghost" title="复制成 Markdown 链接">MD 链接</button>
+      </div>
+
+      <p class="footnote" id="footnote"></p>
+    </section>
+  </main>
+
+  <script src="core/cite.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
